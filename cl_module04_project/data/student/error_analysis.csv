@@ -1,0 +1,13 @@
+case_id,tool,error_category,explanation,proposed_action
+m01,mystem,LEMMA_CONVENTION,Возвращена лемма становиться вместо стать; различие нормализации видовой пары.,DOCUMENT_LIMITATION
+m02,pymorphy3,CONTEXT_DISAMBIGUATION,Существительное сталь ошибочно разобрано как глагол.,DOCUMENT_LIMITATION
+m03,pymorphy3,CONTEXT_DISAMBIGUATION,Инфинитив печь распознан как существительное.,DOCUMENT_LIMITATION
+m05,spacy,CONTEXT_DISAMBIGUATION,Глагол мыть в повелительном наклонении принят за местоимение.,DOCUMENT_LIMITATION
+m06,pymorphy3,POS_SCHEMA,"Притяжательное местоимение имеет метку ADJF, преобразованную в ADJ вместо DET.",ADD_RULE
+m08,mystem,CONTEXT_DISAMBIGUATION,Название инструмента пила разобрано как глагол пить.,DOCUMENT_LIMITATION
+m17,pymorphy3,POS_SCHEMA,"Имя распознано, но признак Name не преобразован в PROPN.",ADD_RULE
+m18,spacy,PROPER_NAME,Неверно восстановлена начальная форма имени Любовь.,DOCUMENT_LIMITATION
+m20,spacy,POS_SCHEMA,Причастие определено как прилагательное с соответствующей леммой.,DOCUMENT_LIMITATION
+m25,spacy,TOKENIZATION_ALIGNMENT,Не удалось сопоставить дефисную словоформу с токенами анализатора.,CHANGE_ALIGNMENT
+m31,spacy,OOV_GUESS,Для нового глагола не восстановлен инфинитив; возможная проблема обработки неологизма.,NEEDS_MORE_DATA
+m35,mystem,POS_SCHEMA,Общая метка CONJ преобразована в CCONJ вместо SCONJ.,ADD_RULE

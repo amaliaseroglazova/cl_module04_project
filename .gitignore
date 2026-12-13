@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.bak
+.env
+
+# Local research materials
+/cl_module04_project/data/raw/research_effective_lr2.csv
+/cl_module04_project/data/student/research_morphology.csv
+/cl_module04_project/outputs/research_candidates.csv
+/cl_module04_project/outputs/research_lr4/

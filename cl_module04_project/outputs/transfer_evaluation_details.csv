@@ -1,0 +1,25 @@
+case_id,case_type,sentence,target,tool,pred_lemma,pred_upos,raw_features,confidence,alternatives,tool_error,gold_lemma,gold_upos,lemma_ok,pos_ok,joint_ok,error_type
+t01,context_ambiguity,Мы открыли новый замок.,замок,pymorphy3,замок,NOUN,"NOUN,inan,masc sing,nomn",0.428571,"замок:NOUN,inan,masc sing,nomn:0.429 || замок:NOUN,inan,masc sing,accs:0.429 || замокнуть:VERB,perf,intr masc,sing,past,indc:0.143",,замок,NOUN,True,True,True,OK
+t01,context_ambiguity,Мы открыли новый замок.,замок,spacy,замок,NOUN,Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing,,,,замок,NOUN,True,True,True,OK
+t01,context_ambiguity,Мы открыли новый замок.,замок,mystem,замок,NOUN,"S,муж,неод=(вин,ед|им,ед)",,"замок:S,муж,неод=(вин,ед|им,ед)",,замок,NOUN,True,True,True,OK
+t02,context_ambiguity,Она мыла посуду.,мыла,pymorphy3,мыло,NOUN,"NOUN,inan,neut sing,gent",0.333333,"мыло:NOUN,inan,neut sing,gent:0.333 || мыть:VERB,impf,tran femn,sing,past,indc:0.333 || мыло:NOUN,inan,neut plur,nomn:0.167 || мыло:NOUN,inan,neut plur,accs:0.167",,мыть,VERB,False,False,False,LEMMA_AND_POS
+t02,context_ambiguity,Она мыла посуду.,мыла,spacy,мыла,VERB,Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act,,,,мыть,VERB,False,True,False,LEMMA_ERROR
+t02,context_ambiguity,Она мыла посуду.,мыла,mystem,мыть,VERB,"V,несов,пе=прош,ед,изъяв,жен",,"мыть:V,несов,пе=прош,ед,изъяв,жен",,мыть,VERB,True,True,True,OK
+t03,context_ambiguity,На полке лежали кусочки мыла.,мыла,pymorphy3,мыло,NOUN,"NOUN,inan,neut sing,gent",0.333333,"мыло:NOUN,inan,neut sing,gent:0.333 || мыть:VERB,impf,tran femn,sing,past,indc:0.333 || мыло:NOUN,inan,neut plur,nomn:0.167 || мыло:NOUN,inan,neut plur,accs:0.167",,мыло,NOUN,True,True,True,OK
+t03,context_ambiguity,На полке лежали кусочки мыла.,мыла,spacy,мыло,NOUN,Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing,,,,мыло,NOUN,True,True,True,OK
+t03,context_ambiguity,На полке лежали кусочки мыла.,мыла,mystem,мыло,NOUN,"S,сред,неод=(вин,мн|род,ед|им,мн)",,"мыло:S,сред,неод=(вин,мн|род,ед|им,мн)",,мыло,NOUN,True,True,True,OK
+t04,proper_name,Мы встретились с Марией.,Марией,pymorphy3,мария,NOUN,"NOUN,anim,femn,Name sing,ablt",1.0,"мария:NOUN,anim,femn,Name sing,ablt:1.000",,Мария,PROPN,True,False,False,POS_ERROR
+t04,proper_name,Мы встретились с Марией.,Марией,spacy,мария,PROPN,Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing,,,,Мария,PROPN,True,True,True,OK
+t04,proper_name,Мы встретились с Марией.,Марией,mystem,мария,NOUN,"S,имя,жен,од=твор,ед",,"мария:S,имя,жен,од=твор,ед",,Мария,PROPN,True,False,False,POS_ERROR
+t05,participle,Написанное письмо отправили.,Написанное,pymorphy3,написать,VERB,"PRTF,perf,tran,past,pssv neut,sing,nomn",0.5,"написать:PRTF,perf,tran,past,pssv neut,sing,nomn:0.500 || написать:PRTF,perf,tran,past,pssv neut,sing,accs:0.500",,написать,VERB,True,True,True,OK
+t05,participle,Написанное письмо отправили.,Написанное,spacy,написанное,ADJ,Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing,,,,написать,VERB,False,False,False,LEMMA_AND_POS
+t05,participle,Написанное письмо отправили.,Написанное,mystem,написать,VERB,"V,сов,пе=(прош,вин,ед,прич,полн,сред,страд|прош,им,ед,прич,полн,сред,страд)",,"написать:V,сов,пе=(прош,вин,ед,прич,полн,сред,страд|прош,им,ед,прич,полн,сред,страд)",,написать,VERB,True,True,True,OK
+t06,hyphen,Он говорил по-английски.,по-английски,pymorphy3,по-английски,ADV,ADVB,1.0,по-английски:ADVB:1.000,,по-английски,ADV,True,True,True,OK
+t06,hyphen,Он говорил по-английски.,по-английски,spacy,,X,TARGET_NOT_ALIGNED,,,,по-английски,ADV,False,False,False,TOKENIZATION_ALIGNMENT
+t06,hyphen,Он говорил по-английски.,по-английски,mystem,по-английски,ADV,ADV=,,по-английски:ADV=,,по-английски,ADV,True,True,True,OK
+t07,oov,Команда дообучила модель.,дообучила,pymorphy3,дообучить,VERB,"VERB,perf,tran femn,sing,past,indc",1.0,"дообучить:VERB,perf,tran femn,sing,past,indc:1.000",,дообучить,VERB,True,True,True,OK
+t07,oov,Команда дообучила модель.,дообучила,spacy,дообучила,VERB,Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act,,,,дообучить,VERB,False,True,False,LEMMA_ERROR
+t07,oov,Команда дообучила модель.,дообучила,mystem,дообучать,VERB,"V,пе=прош,ед,изъяв,жен,сов",,"дообучать:V,пе=прош,ед,изъяв,жен,сов",,дообучить,VERB,False,True,False,LEMMA_ERROR
+t08,oov,Мы создали нейропомощник.,нейропомощник,pymorphy3,нейропомощник,NOUN,"NOUN,anim,masc sing,nomn",1.0,"нейропомощник:NOUN,anim,masc sing,nomn:1.000",,нейропомощник,NOUN,True,True,True,OK
+t08,oov,Мы создали нейропомощник.,нейропомощник,spacy,нейропомощник,NOUN,Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing,,,,нейропомощник,NOUN,True,True,True,OK
+t08,oov,Мы создали нейропомощник.,нейропомощник,mystem,нейропомощник,NOUN,"S,муж,од=им,ед",,"нейропомощник:S,муж,од=им,ед",,нейропомощник,NOUN,True,True,True,OK

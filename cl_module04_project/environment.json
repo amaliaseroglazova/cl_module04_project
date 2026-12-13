@@ -1,0 +1,11 @@
+{
+  "python": "3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "tools": {
+    "pymorphy3": "2.0.6",
+    "spacy": "3.8.21",
+    "pymystem3": "0.2.0",
+    "ru-core-news-sm": "3.8.0"
+  },
+  "mystem_binary_sha256": "2403e7aa088d835f9fcb9500c97de685c873398c64604c355a68b2b419115ba1"
+}

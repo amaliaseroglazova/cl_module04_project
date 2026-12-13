@@ -1,0 +1,28 @@
+{
+  "module": "CL_MODULE_04",
+  "dataset_version": "module04_morph_cases_v1",
+  "reference_mapping_version": "module04_coarse_upos_map_v1",
+  "notebook_orchestration_version": "module04_notebook_orchestration_v2",
+  "notebook_sha256": "1992e91cbff5e60ae12409e54d3ece7231a0b1012e36d7b30ca39b9a053a0554",
+  "input_cases_sha256": "9cc9f73665a0e7149714153d5731aad7d1c385f33c6651d8e3c50a0ec0128aef",
+  "student_gold_sha256": "1b9c004e07218f32f1c836f85fe1363fa188e6ea7956f8b7023da8d0f979da85",
+  "student_errors_sha256": "ab6b54e7ab862ffec0fb9fe33db5afb2ca6a00b98246c11a824e0885852e6e94",
+  "student_transfer_sha256": "5d1418cf2b54da703b3a79a412352e2bdbd3912839d3f58842729cb5b2068749",
+  "research_lr2_effective_sha256": "4d143b0c14e29358e669fb5ea03d7ecef2dbe1ff4383a8fa92cc96665f48267a",
+  "research_input_sha256": "90097c07e5a2721088cde52967ee2b31c84f6c516d4c8b93cea3da6f9d5e56a6",
+  "research_output_sha256": "1225e98f054133b2f73bbd8ba0e5304321a7c24e7b0412537099500560a94fbd",
+  "research_status": "REQUIRES_STUDENT_REVIEW",
+  "code_sha256": "603f691d83f7a05a95add62775e08a3aa75083e98e875bdf20cfebb32d133b2f",
+  "tests_sha256": "6d6c0d8e47c9fca533e42f58bdf5199623847b20e9e879011f83c1f0cdeca549",
+  "outputs_sha256": "2bb73d8654af3d6b4181cce79b739dcec05fee2577c8f146283776d4d601dc27",
+  "tool_versions": {
+    "pymorphy3": "2.0.6",
+    "spacy": "3.8.21",
+    "pymystem3": "0.2.0",
+    "ru-core-news-sm": "3.8.0"
+  },
+  "mystem_binary_sha256": "2403e7aa088d835f9fcb9500c97de685c873398c64604c355a68b2b419115ba1",
+  "python_version": "3.10.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "run_id": "dbcdff3b32e418c1"
+}
